@@ -1,0 +1,142 @@
+[
+  {
+    "id": "text-generation",
+    "name": "Text Generation",
+    "description": "AI tools for writing, conversation, and language generation including chatbots, writing assistants, and language models",
+    "icon_emoji": "💬",
+    "tool_count": 14
+  },
+  {
+    "id": "image-generation",
+    "name": "Image Generation",
+    "description": "AI tools for creating, editing, and enhancing images from text prompts or existing visuals",
+    "icon_emoji": "🎨",
+    "tool_count": 10
+  },
+  {
+    "id": "video-generation",
+    "name": "Video Generation",
+    "description": "AI tools for creating, editing, and repurposing videos including text-to-video, avatar videos, and video editing",
+    "icon_emoji": "🎬",
+    "tool_count": 17
+  },
+  {
+    "id": "audio-music",
+    "name": "Audio & Music",
+    "description": "AI tools for voice synthesis, music generation, audio editing, noise cancellation, and podcast production",
+    "icon_emoji": "🎵",
+    "tool_count": 18
+  },
+  {
+    "id": "code-assistant",
+    "name": "Code Assistant",
+    "description": "AI-powered coding tools including code editors, autocomplete, debugging assistants, and app builders",
+    "icon_emoji": "💻",
+    "tool_count": 17
+  },
+  {
+    "id": "data-analysis",
+    "name": "Data Analysis",
+    "description": "AI tools for data visualization, business intelligence, analytics, and data-driven decision making",
+    "icon_emoji": "📊",
+    "tool_count": 5
+  },
+  {
+    "id": "productivity",
+    "name": "Productivity",
+    "description": "AI tools for scheduling, note-taking, meeting assistance, task management, and workflow optimization",
+    "icon_emoji": "⚡",
+    "tool_count": 20
+  },
+  {
+    "id": "marketing",
+    "name": "Marketing",
+    "description": "AI tools for marketing campaigns, content creation, CRM, sales intelligence, and go-to-market workflows",
+    "icon_emoji": "📣",
+    "tool_count": 8
+  },
+  {
+    "id": "design",
+    "name": "Design",
+    "description": "AI tools for graphic design, presentation creation, website building, infographics, and visual content",
+    "icon_emoji": "✏️",
+    "tool_count": 20
+  },
+  {
+    "id": "education",
+    "name": "Education",
+    "description": "AI tools for tutoring, language learning, math solving, course creation, and academic assistance",
+    "icon_emoji": "🎓",
+    "tool_count": 8
+  },
+  {
+    "id": "healthcare",
+    "name": "Healthcare",
+    "description": "AI tools for clinical documentation, mental health support, medical research, and patient care",
+    "icon_emoji": "🏥",
+    "tool_count": 8
+  },
+  {
+    "id": "finance",
+    "name": "Finance",
+    "description": "AI tools for financial research, investment analysis, contract management, and legal and accounting workflows",
+    "icon_emoji": "💰",
+    "tool_count": 5
+  },
+  {
+    "id": "customer-support",
+    "name": "Customer Support",
+    "description": "AI tools for helpdesk automation, live chat, ticket triage, and customer service improvement",
+    "icon_emoji": "🎧",
+    "tool_count": 6
+  },
+  {
+    "id": "writing",
+    "name": "Writing",
+    "description": "AI tools for writing assistance, grammar checking, paraphrasing, and professional writing enhancement",
+    "icon_emoji": "✍️",
+    "tool_count": 8
+  },
+  {
+    "id": "translation",
+    "name": "Translation",
+    "description": "AI tools for language translation, localization, and multilingual content creation",
+    "icon_emoji": "🌐",
+    "tool_count": 3
+  },
+  {
+    "id": "seo",
+    "name": "SEO",
+    "description": "AI tools for search engine optimization, keyword research, content optimization, and SERP analysis",
+    "icon_emoji": "🔍",
+    "tool_count": 10
+  },
+  {
+    "id": "social-media",
+    "name": "Social Media",
+    "description": "AI tools for social media scheduling, content creation, analytics, and audience management",
+    "icon_emoji": "📱",
+    "tool_count": 5
+  },
+  {
+    "id": "email",
+    "name": "Email",
+    "description": "AI tools for email marketing automation, cold outreach personalization, and email campaign optimization",
+    "icon_emoji": "📧",
+    "tool_count": 8
+  },
+  {
+    "id": "research",
+    "name": "Research",
+    "description": "AI tools for academic research, literature review, document analysis, and knowledge management",
+    "icon_emoji": "🔬",
+    "tool_count": 12
+  },
+  {
+    "id": "automation",
+    "name": "Automation",
+    "description": "AI-powered workflow automation tools for connecting apps, automating repetitive tasks, and building workflows",
+    "icon_emoji": "🤖",
+    "tool_count": 5
+  }
+]

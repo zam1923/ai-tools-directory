@@ -1,0 +1,326 @@
+[
+  {
+    "id": "developer",
+    "name": "Developer",
+    "description": "Software engineers and programmers building applications and systems",
+    "recommended_tool_ids": ["cursor", "github-copilot", "windsurf-ai", "codeium-ai", "bolt-new", "v0-vercel", "chatgpt", "claude", "copilot-microsoft", "tabnine-ai"]
+  },
+  {
+    "id": "designer",
+    "name": "Designer",
+    "description": "Graphic designers, UI/UX designers, and visual creative professionals",
+    "recommended_tool_ids": ["midjourney", "adobe-firefly", "canva-ai", "framer-ai", "dalle", "stable-diffusion", "adobe-express-ai", "figma-ai", "gamma-app", "topaz-ai"]
+  },
+  {
+    "id": "writer",
+    "name": "Writer",
+    "description": "Content writers, bloggers, authors, and copywriters",
+    "recommended_tool_ids": ["grammarly", "chatgpt", "claude", "jasper", "writesonic", "quillbot-ai", "prowritingaid-ai", "wordtune-ai", "copy-ai", "notion-ai"]
+  },
+  {
+    "id": "marketer",
+    "name": "Marketer",
+    "description": "Digital marketers, brand managers, and marketing strategists",
+    "recommended_tool_ids": ["jasper", "copy-ai", "semrush-ai", "surfer-seo", "canva-ai", "hubspot-ai", "anyword-ai", "hootsuite-ai", "mailchimp-ai", "chatgpt"]
+  },
+  {
+    "id": "teacher",
+    "name": "Teacher",
+    "description": "School teachers, university professors, and online educators",
+    "recommended_tool_ids": ["khanmigo-ai", "chatgpt", "duolingo-max", "canva-ai", "gamma-app", "synthesia", "notion-ai", "grammarly", "tome-ai", "beautiful-ai"]
+  },
+  {
+    "id": "doctor",
+    "name": "Doctor",
+    "description": "Physicians, surgeons, and medical practitioners",
+    "recommended_tool_ids": ["nuance-dax", "suki-ai", "consensus-ai", "chatgpt", "elicit-ai", "claude", "perplexity", "notebooklm", "otter-ai", "microsoft-designer-ai"]
+  },
+  {
+    "id": "lawyer",
+    "name": "Lawyer",
+    "description": "Attorneys, legal counselors, and law professionals",
+    "recommended_tool_ids": ["harvey-ai", "docusign-ai", "chatpdf-ai", "claude", "chatgpt", "grammarly", "notion-ai", "otter-ai", "deepl-translator", "perplexity"]
+  },
+  {
+    "id": "accountant",
+    "name": "Accountant",
+    "description": "CPAs, financial accountants, and bookkeeping professionals",
+    "recommended_tool_ids": ["chatgpt", "copilot-microsoft", "julius-ai", "power-bi-ai", "claude", "notion-ai", "grammarly", "docusign-ai", "zapier-ai", "tableau-einstein"]
+  },
+  {
+    "id": "hr-manager",
+    "name": "HR Manager",
+    "description": "Human resources professionals managing recruitment and employee relations",
+    "recommended_tool_ids": ["chatgpt", "grammarly", "notion-ai", "otter-ai", "fireflies-ai", "synthesia", "copilot-microsoft", "tidio-ai", "claude", "zapier-ai"]
+  },
+  {
+    "id": "sales-rep",
+    "name": "Sales Rep",
+    "description": "Sales professionals, account executives, and business development managers",
+    "recommended_tool_ids": ["gong-ai", "apollo-io", "lemlist-ai", "smartwriter-ai", "hubspot-ai", "salesforce-einstein", "chatgpt", "otter-ai", "fathom-ai", "copilot-microsoft"]
+  },
+  {
+    "id": "data-scientist",
+    "name": "Data Scientist",
+    "description": "Data scientists, ML engineers, and quantitative analysts",
+    "recommended_tool_ids": ["chatgpt", "claude", "julius-ai", "tableau-einstein", "power-bi-ai", "hugging-face-hub", "together-ai", "replicate-com", "cursor", "perplexity"]
+  },
+  {
+    "id": "student",
+    "name": "Student",
+    "description": "University students, high school students, and lifelong learners",
+    "recommended_tool_ids": ["chatgpt", "khanmigo-ai", "photomath-ai", "quillbot-ai", "grammarly", "duolingo-max", "notebooklm", "perplexity", "elicit-ai", "consensus-ai"]
+  },
+  {
+    "id": "photographer",
+    "name": "Photographer",
+    "description": "Professional and amateur photographers editing and sharing images",
+    "recommended_tool_ids": ["topaz-ai", "adobe-firefly", "photoroom-ai", "midjourney", "luminar-neo", "canva-ai", "stable-diffusion", "dalle", "adobe-express-ai", "flux-1"]
+  },
+  {
+    "id": "video-editor",
+    "name": "Video Editor",
+    "description": "Video producers, editors, and post-production professionals",
+    "recommended_tool_ids": ["descript", "runway", "opus-clip-ai", "heygen", "adobe-podcast-ai", "topaz-ai", "invideo-ai", "pictory-ai", "krisp-ai", "luma-dream-machine"]
+  },
+  {
+    "id": "musician",
+    "name": "Musician",
+    "description": "Music producers, composers, and performing artists",
+    "recommended_tool_ids": ["suno", "udio-music", "aiva-music", "soundraw", "mubert", "beatoven-ai", "elevenlabs", "descript", "claude", "chatgpt"]
+  },
+  {
+    "id": "entrepreneur",
+    "name": "Entrepreneur",
+    "description": "Startup founders, business owners, and solopreneurs",
+    "recommended_tool_ids": ["chatgpt", "notion-ai", "mixo-io", "gamma-app", "canva-ai", "hubspot-ai", "zapier-ai", "claude", "perplexity", "gamma-presentation"]
+  },
+  {
+    "id": "project-manager",
+    "name": "Project Manager",
+    "description": "Project managers, product owners, and agile coaches",
+    "recommended_tool_ids": ["notion-ai", "copilot-microsoft", "otter-ai", "fathom-ai", "reclaim-ai", "motion-app", "clockwise-ai", "chatgpt", "claude", "tldv-ai"]
+  },
+  {
+    "id": "ux-researcher",
+    "name": "UX Researcher",
+    "description": "User experience researchers and product design researchers",
+    "recommended_tool_ids": ["tldv-ai", "otter-ai", "fathom-ai", "chatgpt", "notion-ai", "claude", "perplexity", "gamma-app", "julius-ai", "read-ai"]
+  },
+  {
+    "id": "content-creator",
+    "name": "Content Creator",
+    "description": "YouTubers, TikTokers, bloggers, and digital content creators",
+    "recommended_tool_ids": ["chatgpt", "descript", "canva-ai", "suno", "elevenlabs", "opus-clip-ai", "invideo-ai", "grammarly", "adobe-podcast-ai", "riverside-fm"]
+  },
+  {
+    "id": "social-media-manager",
+    "name": "Social Media Manager",
+    "description": "Social media managers and community managers for brands",
+    "recommended_tool_ids": ["hootsuite-ai", "buffer-ai", "later-social", "canva-ai", "chatgpt", "midjourney", "copy-ai", "pictory-ai", "fliki", "jasper"]
+  },
+  {
+    "id": "real-estate-agent",
+    "name": "Real Estate Agent",
+    "description": "Realtors, property agents, and real estate professionals",
+    "recommended_tool_ids": ["chatgpt", "grammarly", "canva-ai", "midjourney", "gamma-app", "copy-ai", "mailchimp-ai", "notion-ai", "heygen", "descript"]
+  },
+  {
+    "id": "financial-analyst",
+    "name": "Financial Analyst",
+    "description": "Financial analysts, investment researchers, and portfolio managers",
+    "recommended_tool_ids": ["finchat-io", "alphasense-ai", "perplexity", "julius-ai", "tableau-einstein", "power-bi-ai", "chatgpt", "claude", "notion-ai", "copilot-microsoft"]
+  },
+  {
+    "id": "journalist",
+    "name": "Journalist",
+    "description": "News reporters, investigative journalists, and media professionals",
+    "recommended_tool_ids": ["perplexity", "chatgpt", "otter-ai", "grammarly", "claude", "deepl-translator", "notion-ai", "consensus-ai", "fathom-ai", "writesonic"]
+  },
+  {
+    "id": "translator",
+    "name": "Translator",
+    "description": "Professional language translators and localization specialists",
+    "recommended_tool_ids": ["deepl-translator", "google-translate-ai", "chatgpt", "claude", "elevenlabs", "heygen", "synthesia", "grammarly", "notion-ai", "wordtune-ai"]
+  },
+  {
+    "id": "customer-support-agent",
+    "name": "Customer Support Agent",
+    "description": "Customer service representatives and support specialists",
+    "recommended_tool_ids": ["zendesk-ai", "intercom-ai", "tidio-ai", "chatgpt", "grammarly", "krisp-ai", "notion-ai", "textblaze-ai", "otter-ai", "freshdesk"]
+  },
+  {
+    "id": "podcaster",
+    "name": "Podcaster",
+    "description": "Podcast hosts, audio content creators, and radio producers",
+    "recommended_tool_ids": ["descript", "riverside-fm", "elevenlabs", "otter-ai", "adobe-podcast-ai", "cleanvoice-ai", "murf-ai", "suno", "krisp-ai", "fathom-ai"]
+  },
+  {
+    "id": "seo-specialist",
+    "name": "SEO Specialist",
+    "description": "SEO professionals, digital marketing specialists, and search strategists",
+    "recommended_tool_ids": ["semrush-ai", "ahrefs-ai", "surfer-seo", "frase-io", "clearscope", "scalenut-ai", "chatgpt", "writesonic", "jasper", "perplexity"]
+  },
+  {
+    "id": "product-manager",
+    "name": "Product Manager",
+    "description": "Product managers, product owners, and digital product strategists",
+    "recommended_tool_ids": ["notion-ai", "chatgpt", "claude", "perplexity", "gamma-app", "fathom-ai", "tldv-ai", "julius-ai", "lovable-dev", "v0-vercel"]
+  },
+  {
+    "id": "startup-founder",
+    "name": "Startup Founder",
+    "description": "Tech startup founders and early-stage entrepreneurs",
+    "recommended_tool_ids": ["chatgpt", "claude", "lovable-dev", "bolt-new", "notion-ai", "mixo-io", "gamma-app", "perplexity", "zapier-ai", "hubspot-ai"]
+  },
+  {
+    "id": "copywriter",
+    "name": "Copywriter",
+    "description": "Advertising copywriters and marketing communication specialists",
+    "recommended_tool_ids": ["jasper", "copy-ai", "anyword-ai", "chatgpt", "claude", "grammarly", "writesonic", "wordtune-ai", "surfer-seo", "notion-ai"]
+  },
+  {
+    "id": "e-commerce-seller",
+    "name": "E-Commerce Seller",
+    "description": "Online store owners, Amazon sellers, and Shopify merchants",
+    "recommended_tool_ids": ["photoroom-ai", "canva-ai", "chatgpt", "klaviyo-ai", "mailchimp-ai", "copy-ai", "midjourney", "tidio-ai", "zapier-ai", "jasper"]
+  },
+  {
+    "id": "game-developer",
+    "name": "Game Developer",
+    "description": "Video game developers, indie game creators, and game designers",
+    "recommended_tool_ids": ["cursor", "github-copilot", "leonardo-ai", "midjourney", "stable-diffusion", "elevenlabs", "suno", "udio-music", "chatgpt", "claude"]
+  },
+  {
+    "id": "researcher",
+    "name": "Researcher",
+    "description": "Academic researchers, scientists, and knowledge professionals",
+    "recommended_tool_ids": ["perplexity", "consensus-ai", "elicit-ai", "notebooklm", "claude", "chatpdf-ai", "google-notebooklm", "semantic-scholar", "notion-ai", "chatgpt"]
+  },
+  {
+    "id": "recruiter",
+    "name": "Recruiter",
+    "description": "HR recruiters, talent acquisition specialists, and headhunters",
+    "recommended_tool_ids": ["chatgpt", "apollo-io", "smartwriter-ai", "grammarly", "notion-ai", "otter-ai", "lemlist-ai", "copilot-microsoft", "claude", "calendly"]
+  },
+  {
+    "id": "accountant-finance",
+    "name": "Financial Controller",
+    "description": "Financial controllers, CFOs, and finance department leads",
+    "recommended_tool_ids": ["copilot-microsoft", "julius-ai", "power-bi-ai", "tableau-einstein", "finchat-io", "chatgpt", "claude", "docusign-ai", "notion-ai", "zapier-ai"]
+  },
+  {
+    "id": "digital-artist",
+    "name": "Digital Artist",
+    "description": "Digital illustrators, concept artists, and NFT creators",
+    "recommended_tool_ids": ["midjourney", "stable-diffusion", "adobe-firefly", "ideogram", "flux-1", "leonardo-ai", "kling-ai", "runway", "dalle", "canva-ai"]
+  },
+  {
+    "id": "therapist",
+    "name": "Therapist",
+    "description": "Mental health therapists, counselors, and psychologists",
+    "recommended_tool_ids": ["chatgpt", "claude", "otter-ai", "grammarly", "notion-ai", "woebot-health", "perplexity", "consensus-ai", "fathom-ai", "copilot-microsoft"]
+  },
+  {
+    "id": "executive",
+    "name": "Executive",
+    "description": "C-suite executives, directors, and senior business leaders",
+    "recommended_tool_ids": ["copilot-microsoft", "perplexity", "chatgpt", "claude", "power-bi-ai", "fathom-ai", "notion-ai", "beautiful-ai", "gamma-app", "tableau-einstein"]
+  },
+  {
+    "id": "engineer-hardware",
+    "name": "Hardware Engineer",
+    "description": "Electrical, mechanical, and systems engineers",
+    "recommended_tool_ids": ["chatgpt", "claude", "cursor", "perplexity", "consensus-ai", "notebooklm", "grammarly", "notion-ai", "copilot-microsoft", "julius-ai"]
+  },
+  {
+    "id": "architect",
+    "name": "Architect",
+    "description": "Building architects, urban planners, and interior designers",
+    "recommended_tool_ids": ["midjourney", "stable-diffusion", "chatgpt", "adobe-firefly", "leonardo-ai", "canva-ai", "gamma-app", "notion-ai", "grammarly", "claude"]
+  },
+  {
+    "id": "operations-manager",
+    "name": "Operations Manager",
+    "description": "Business operations managers and process optimization professionals",
+    "recommended_tool_ids": ["notion-ai", "zapier-ai", "make-com", "n8n-io", "copilot-microsoft", "chatgpt", "tableau-einstein", "motion-app", "reclaim-ai", "julius-ai"]
+  },
+  {
+    "id": "business-consultant",
+    "name": "Business Consultant",
+    "description": "Management consultants, strategy advisors, and business analysts",
+    "recommended_tool_ids": ["chatgpt", "perplexity", "claude", "beautiful-ai", "gamma-app", "notion-ai", "julius-ai", "tableau-einstein", "grammarly", "alphasense-ai"]
+  },
+  {
+    "id": "nursing",
+    "name": "Nurse",
+    "description": "Registered nurses, nurse practitioners, and clinical nurses",
+    "recommended_tool_ids": ["suki-ai", "chatgpt", "otter-ai", "consensus-ai", "grammarly", "notion-ai", "perplexity", "copilot-microsoft", "claude", "elicit-ai"]
+  },
+  {
+    "id": "scientist",
+    "name": "Scientist",
+    "description": "Research scientists, lab researchers, and scientific professionals",
+    "recommended_tool_ids": ["elicit-ai", "consensus-ai", "perplexity", "chatgpt", "claude", "notebooklm", "julius-ai", "cursor", "grammarly", "notion-ai"]
+  },
+  {
+    "id": "nonprofit-worker",
+    "name": "Nonprofit Worker",
+    "description": "Nonprofit staff, grant writers, and social impact professionals",
+    "recommended_tool_ids": ["chatgpt", "grammarly", "canva-ai", "mailchimp-ai", "notion-ai", "gamma-app", "copy-ai", "hootsuite-ai", "buffer-ai", "claude"]
+  },
+  {
+    "id": "event-planner",
+    "name": "Event Planner",
+    "description": "Event coordinators, wedding planners, and corporate event managers",
+    "recommended_tool_ids": ["chatgpt", "canva-ai", "notion-ai", "grammarly", "gamma-app", "mailchimp-ai", "midjourney", "zapier-ai", "copy-ai", "heygen"]
+  },
+  {
+    "id": "supply-chain-manager",
+    "name": "Supply Chain Manager",
+    "description": "Supply chain and logistics professionals",
+    "recommended_tool_ids": ["chatgpt", "copilot-microsoft", "tableau-einstein", "julius-ai", "zapier-ai", "notion-ai", "claude", "power-bi-ai", "salesforce-einstein", "make-com"]
+  },
+  {
+    "id": "cybersecurity-analyst",
+    "name": "Cybersecurity Analyst",
+    "description": "Information security professionals and cyber threat analysts",
+    "recommended_tool_ids": ["chatgpt", "claude", "cursor", "github-copilot", "perplexity", "notion-ai", "grammarly", "copilot-microsoft", "together-ai", "hugging-face-hub"]
+  },
+  {
+    "id": "tutor",
+    "name": "Tutor",
+    "description": "Private tutors, academic coaches, and educational mentors",
+    "recommended_tool_ids": ["khanmigo-ai", "chatgpt", "photomath-ai", "claude", "grammarly", "duolingo-max", "notebooklm", "gamma-app", "quillbot-ai", "perplexity"]
+  },
+  {
+    "id": "interior-designer",
+    "name": "Interior Designer",
+    "description": "Interior designers, decorators, and space design professionals",
+    "recommended_tool_ids": ["midjourney", "stable-diffusion", "adobe-firefly", "canva-ai", "dalle", "chatgpt", "gamma-app", "beautiful-ai", "notion-ai", "grammarly"]
+  },
+  {
+    "id": "pharmacist",
+    "name": "Pharmacist",
+    "description": "Licensed pharmacists and pharmaceutical professionals",
+    "recommended_tool_ids": ["chatgpt", "claude", "perplexity", "consensus-ai", "elicit-ai", "grammarly", "notion-ai", "copilot-microsoft", "chatpdf-ai", "otter-ai"]
+  },
+  {
+    "id": "chef",
+    "name": "Chef",
+    "description": "Professional chefs, culinary creators, and food professionals",
+    "recommended_tool_ids": ["chatgpt", "canva-ai", "midjourney", "grammarly", "notion-ai", "mailchimp-ai", "copy-ai", "hootsuite-ai", "gamma-app", "buffer-ai"]
+  },
+  {
+    "id": "fitness-trainer",
+    "name": "Fitness Trainer",
+    "description": "Personal trainers, fitness coaches, and wellness instructors",
+    "recommended_tool_ids": ["chatgpt", "canva-ai", "notion-ai", "grammarly", "mailchimp-ai", "hootsuite-ai", "later-social", "copy-ai", "heygen", "gamma-app"]
+  },
+  {
+    "id": "therapist-2",
+    "name": "Occupational Therapist",
+    "description": "Occupational therapists and rehabilitation specialists",
+    "recommended_tool_ids": ["chatgpt", "claude", "otter-ai", "grammarly", "notion-ai", "perplexity", "consensus-ai", "copilot-microsoft", "chatpdf-ai", "suki-ai"]
+  }
+]
