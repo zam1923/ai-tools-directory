@@ -8,7 +8,8 @@ export async function generateStaticParams() {
   return categories.map(cat => ({ id: cat.id }))
 }
 
-export async function generateMetadata({ params }: { params: { id: string } }): Promise<Metadata> {
+export async function generateMetadata({ params: p }: { params: Promise<{ id: string }> }): Promise<Metadata> {
+  const params = await p
   const cat = categories.find(c => c.id === params.id)
   if (!cat) return {}
   return {
@@ -18,7 +19,8 @@ export async function generateMetadata({ params }: { params: { id: string } }): 
   }
 }
 
-export default function CategoryPage({ params }: { params: { id: string } }) {
+export default async function CategoryPage({ params: p }: { params: Promise<{ id: string }> }) {
+  const params = await p
   const cat = categories.find(c => c.id === params.id)
   if (!cat) notFound()
 

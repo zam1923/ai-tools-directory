@@ -7,7 +7,8 @@ export async function generateStaticParams() {
   return tools.map(t => ({ id: t.id }))
 }
 
-export async function generateMetadata({ params }: { params: { id: string } }): Promise<Metadata> {
+export async function generateMetadata({ params: p }: { params: Promise<{ id: string }> }): Promise<Metadata> {
+  const params = await p
   const tool = getToolById(params.id)
   if (!tool) return {}
   return {
@@ -17,7 +18,8 @@ export async function generateMetadata({ params }: { params: { id: string } }): 
   }
 }
 
-export default function PricingPage({ params }: { params: { id: string } }) {
+export default async function PricingPage({ params: p }: { params: Promise<{ id: string }> }) {
+  const params = await p
   const tool = getToolById(params.id)
   if (!tool) notFound()
 

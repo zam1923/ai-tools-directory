@@ -1,3 +1,4 @@
+export const dynamic = "force-static";
 import { MetadataRoute } from 'next'
 import { tools, categories, professions, comparisons } from '@/lib/data'
 

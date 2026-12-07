@@ -31,7 +31,8 @@ export async function generateStaticParams() {
   return getAllComparisonSlugs().map(slug => ({ slug }))
 }
 
-export async function generateMetadata({ params }: { params: { slug: string } }): Promise<Metadata> {
+export async function generateMetadata({ params: p }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
+  const params = await p
   const parts = params.slug.split('-vs-')
   if (parts.length !== 2) return {}
   const toolA = getToolById(parts[0])
@@ -54,7 +55,8 @@ function ComparisonRow({ label, valueA, valueB }: { label: string; valueA: strin
   )
 }
 
-export default function ComparePage({ params }: { params: { slug: string } }) {
+export default async function ComparePage({ params: p }: { params: Promise<{ slug: string }> }) {
+  const params = await p
   const parts = params.slug.split('-vs-')
   if (parts.length !== 2) notFound()
   const toolA = getToolById(parts[0])

@@ -8,7 +8,8 @@ export async function generateStaticParams() {
   return tools.map(t => ({ id: t.id }))
 }
 
-export async function generateMetadata({ params }: { params: { id: string } }): Promise<Metadata> {
+export async function generateMetadata({ params: p }: { params: Promise<{ id: string }> }): Promise<Metadata> {
+  const params = await p
   const tool = getToolById(params.id)
   if (!tool) return {}
   const altCount = tools.filter(t => t.category === tool.category && t.id !== tool.id).length
@@ -19,7 +20,8 @@ export async function generateMetadata({ params }: { params: { id: string } }): 
   }
 }
 
-export default function AlternativesPage({ params }: { params: { id: string } }) {
+export default async function AlternativesPage({ params: p }: { params: Promise<{ id: string }> }) {
+  const params = await p
   const tool = getToolById(params.id)
   if (!tool) notFound()
 

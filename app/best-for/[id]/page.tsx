@@ -8,7 +8,8 @@ export async function generateStaticParams() {
   return professions.map(p => ({ id: p.id }))
 }
 
-export async function generateMetadata({ params }: { params: { id: string } }): Promise<Metadata> {
+export async function generateMetadata({ params: p }: { params: Promise<{ id: string }> }): Promise<Metadata> {
+  const params = await p
   const prof = professions.find(p => p.id === params.id)
   if (!prof) return {}
   return {
@@ -18,7 +19,8 @@ export async function generateMetadata({ params }: { params: { id: string } }): 
   }
 }
 
-export default function ProfessionPage({ params }: { params: { id: string } }) {
+export default async function ProfessionPage({ params: p }: { params: Promise<{ id: string }> }) {
+  const params = await p
   const prof = professions.find(p => p.id === params.id)
   if (!prof) notFound()
 
